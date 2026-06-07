@@ -1,0 +1,25 @@
+{
+  "name": "nokosotp",
+  "version": "1.0.0",
+  "description": "Platform OTP Instan, Aman & Terpercaya",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "axios": "^1.7.7",
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "NokosOTP",
+  "license": "ISC"
+}
